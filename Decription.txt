@@ -1,0 +1,46 @@
+The bigger picture :
+I have a bigger plan.
+I want to have modules / services on my website / web app
+
+I want to have a public website editable with a CMS
+I want to have a private admin portal to access the CMS
+I want to have a private document area where the admin of the website can create edit quotes / invoices & generate pdf : the data of the documents will be stored in a db for history and keeping & I would store the pdf documents too for history & data managment
+I want to have a private analysis portal :
+Analysis Portal The user : admin are providing analysis services to companies. 
+How it works a customer sends some specimen / samples for analysis to my company, the company do some analysis and sends the results in pdf or other format to the customer, the customer pays for the service.
+Most of the time it is HPLC or bio analysis. 
+
+
+One other service, the customer orders some kits and  some vials of biologic stuff is sent to the customer, some times it takes time to generate the stuff.
+
+My role as a developer & IT guy 
+
+I want to create a private analysis portal so the user can put the data on the database and generate reports.
+First objective is to ease the report generation form data.
+For now the data is inside excel spreadsheets and a python scripts reads the data and fills a word template that is after saved as pdf and send to the custommer.
+
+The goal is to streamline this process :
+
+Fist create a template creator : an portal created for designing the templates for the pdf that will be filled with the data later : use HTML & CSS on a A4 page format and later fill it wil data and informations from tha database.
+I would build something like block builder & page builder but for a HTML page in A4 format.
+
+So it is the Template Builder
+Second step it the data importer :
+All the data is in excel spreadsheets, the goal is to create a blueprint for each type of xlsx file.
+And use python to import the data from the spread sheet to the data base.
+
+For example :
+
+Some sheets will have columns in the first line of the document and the data will be all the rows after.
+
+Some documents will have the names of the data in the first column of the document and the data will be all the columns after the first  column.
+
+The goal is to create blueprints for each type of documents that will import the data correctly to the database.
+
+The 3d step is to generate editable report form the templates & the data
+I would have a rich text editor to edit the documents after and add some elements or correct update some elements.
+The document can be after exported as pdf.
+
+The final ideal will be to create a customer portal, where the customer can connect and find the results of the analysis. and maybe some data graphs and analysis.
+
+The customer will be able to find previous reports and visualize data.
